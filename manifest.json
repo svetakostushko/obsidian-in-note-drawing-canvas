@@ -1,0 +1,10 @@
+{
+  "id": "in-note-drawing-canvas",
+  "name": "In Note Drawing Canvas",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Draw directly inside notes with a finite, zoomable canvas that saves as PNG.",
+  "author": "bibizyana",
+  "authorUrl": "",
+  "main": "main.js"
+}
